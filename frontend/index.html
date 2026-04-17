@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HomeSync — Intelligent Automation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+            },
+            surface: {
+              50: '#f8f9fa',
+              100: '#f1f5f9',
+            }
+          },
+          boxShadow: {
+            'soft': '0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03)',
+            'card': '0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025)',
+            'float': '0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02)',
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      color: #334155;
+    }
+    .text-balance {
+      text-wrap: balance;
+    }
+  </style>
+</head>
+<body class="bg-surface-50 antialiased font-sans">
+
+  <!-- NAV -->
+  <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-6 h-[72px] flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-brand-600 text-xl tracking-tight">HomeSync</span>
+      </div>
+      
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-500">
+        <a href="#features" class="text-brand-600 border-b-2 border-brand-600 pb-1 -mb-[3px]">Features</a>
+        <a href="#architecture" class="hover:text-slate-900 transition-colors">Architecture</a>
+        <a href="#devices" class="hover:text-slate-900 transition-colors">Energy</a>
+        <a href="#support" class="hover:text-slate-900 transition-colors">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative bg-surface-50 pt-20 pb-24 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+      <div class="z-10">
+        <h1 class="text-5xl md:text-6xl font-extrabold text-slate-900 leading-[1.1] text-balance mb-6">
+          HomeSync: The Bridge to
+          <span class="text-brand-600 block mt-2">Intelligent</span>
+          Automation.
+        </h1>
+        <p class="text-lg text-slate-500 leading-relaxed max-w-lg mb-8">
+          A high-performance, software-only integration layer for Home Assistant. Seamlessly bridge the gap between complex hardware ecosystems and elegant automation workflows.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center gap-4">
+          <a href="#architecture" class="w-full sm:w-auto bg-brand-600 hover:bg-brand-700 text-white font-medium px-8 py-3.5 rounded-xl shadow-sm transition-all flex items-center justify-center gap-2">
+            View Documentation
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+          <a href="https://github.com/VivekkumarChauhan/HomeSync" target="_blank" class="w-full sm:w-auto bg-white border-2 border-brand-50 hover:border-brand-100 text-brand-600 font-medium px-8 py-3.5 rounded-xl shadow-sm transition-all flex items-center justify-center">
+            GitHub Repository
+          </a>
+        </div>
+      </div>
+      
+      <div class="relative z-10 w-full rounded-3xl overflow-hidden shadow-float rotate-2 hover:rotate-0 transition-transform duration-500 ease-out border-[8px] border-white bg-white">
+        <!-- Floating Pill -->
+        <div class="absolute top-6 right-6 bg-[#00d6aa] text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg z-20 flex items-center gap-2 tracking-wider">
+          <div class="w-2 h-2 bg-white rounded-full animate-pulse"></div>
+          SYSTEM ONLINE
+        </div>
+        <!-- Using generated image -->
+        <img src="/images/hero_dashboard.png" alt="Dashboard Interface" class="w-full h-auto object-cover rounded-2xl scale-[1.02]" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="bg-surface-50 py-24 border-t border-gray-200/60">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Engineered for Performance</h2>
+        <p class="text-slate-500">The core pillars of the HomeSync integration architecture.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Feature 1 -->
+        <div class="bg-white rounded-[24px] p-8 shadow-card border border-gray-100 transition-transform hover:-translate-y-1 duration-300">
+          <div class="w-12 h-12 bg-brand-50 rounded-xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Custom Integration</h3>
+          <p class="text-slate-500 text-sm leading-relaxed mb-6">
+            Built using the native Home Assistant integration framework for seamless discovery and configuration.
+          </p>
+          <a href="#" class="text-brand-600 text-xs font-semibold uppercase tracking-wider flex items-center gap-1 hover:text-brand-700">
+            Learn more <span>→</span>
+          </a>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="bg-white rounded-[24px] p-8 shadow-card border border-gray-100 transition-transform hover:-translate-y-1 duration-300">
+          <div class="w-12 h-12 bg-brand-50 rounded-xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">REST API Backend</h3>
+          <p class="text-slate-500 text-sm leading-relaxed mb-6">
+            A robust FastAPI REST API backend layer managing persistent device states and secure communication channels.
+          </p>
+          <a href="#" class="text-brand-600 text-xs font-semibold uppercase tracking-wider flex items-center gap-1 hover:text-brand-700">
+            API Specs <span>→</span>
+          </a>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="bg-white rounded-[24px] p-8 shadow-card border border-gray-100 transition-transform hover:-translate-y-1 duration-300">
+          <div class="w-12 h-12 bg-brand-50 rounded-xl flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">DataUpdateCoordinator</h3>
+          <p class="text-slate-500 text-sm leading-relaxed mb-6">
+            Optimized state polling and push updates using HA's most efficient architectural pattern for low latency.
+          </p>
+          <a href="#" class="text-brand-600 text-xs font-semibold uppercase tracking-wider flex items-center gap-1 hover:text-brand-700">
+            Documentation <span>→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATA PIPELINE -->
+  <section id="architecture" class="bg-surface-50 pb-24">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl font-bold text-slate-900 mb-4">Unified Data Pipeline</h2>
+      </div>
+
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 relative">
+        <div class="text-slate-300 hidden md:block absolute top-[40px] left-[15%] right-[15%] h-0.5 bg-slate-200 z-0"></div>
+
+        <div class="z-10 flex flex-col items-center bg-surface-50 p-2">
+          <div class="w-20 h-20 bg-white rounded-2xl shadow-card border border-gray-100 flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <div class="font-bold text-slate-900 text-sm">Home Assistant</div>
+          <div class="text-xs text-slate-400 mt-1">HA Core / UI</div>
+        </div>
+
+        <div class="text-slate-300 md:hidden">↓</div>
+        <div class="text-slate-300 hidden md:block bg-surface-50 px-2 z-10">→</div>
+
+        <div class="z-10 flex flex-col items-center bg-surface-50 p-2">
+          <div class="w-20 h-20 bg-white rounded-2xl shadow-card border border-gray-100 flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="font-bold text-slate-900 text-sm">FastAPI / API</div>
+          <div class="text-xs text-slate-400 mt-1">REST Middleware</div>
+        </div>
+
+        <div class="text-slate-300 md:hidden">↓</div>
+        <div class="text-slate-300 hidden md:block bg-surface-50 px-2 z-10">→</div>
+
+        <div class="z-10 flex flex-col items-center bg-surface-50 p-2">
+          <div class="w-20 h-20 bg-white rounded-2xl shadow-card border border-gray-100 flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-violet-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg>
+          </div>
+          <div class="font-bold text-slate-900 text-sm">Device Data</div>
+          <div class="text-xs text-slate-400 mt-1">State Logic</div>
+        </div>
+
+        <div class="text-slate-300 md:hidden">↓</div>
+        <div class="text-slate-300 hidden md:block bg-surface-50 px-2 z-10">→</div>
+
+        <div class="z-10 flex flex-col items-center bg-surface-50 p-2">
+          <div class="w-20 h-20 bg-white rounded-2xl shadow-card border border-gray-100 flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-sky-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </div>
+          <div class="font-bold text-slate-900 text-sm">Dashboard</div>
+          <div class="text-xs text-slate-400 mt-1">Lovelace UI</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ENTITY CONTROL -->
+  <section id="devices" class="bg-gray-200 py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="mb-12">
+        <h2 class="text-2xl font-bold text-slate-900">Simulated Entity Control</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Light Card -->
+        <div id="card_light_living_room" onclick="toggleDevice('light_living_room')" class="bg-white rounded-2xl p-6 shadow-sm border border-transparent hover:border-brand-200 transition-colors cursor-pointer">
+          <div class="flex justify-between items-start mb-6">
+            <div class="w-10 h-10 bg-yellow-50 rounded-full flex items-center justify-center">
+              <span class="text-yellow-500 text-xl font-bold">💡</span>
+            </div>
+            <span id="status_light_living_room" class="bg-emerald-50 text-emerald-600 text-[10px] font-bold px-2.5 py-1 rounded-full tracking-wide transition-colors">ACTIVE</span>
+          </div>
+          <h3 class="font-bold text-slate-900 text-lg">Light</h3>
+          <p class="text-slate-400 text-xs mb-4">Living Room Main</p>
+          <div class="flex items-baseline gap-1 mt-auto">
+            <span id="val_light_living_room" class="text-3xl font-extrabold text-slate-900">85</span>
+            <span class="text-slate-400 font-medium">%</span>
+          </div>
+        </div>
+
+        <!-- Fan Card -->
+        <div id="card_fan_living_room" onclick="toggleDevice('fan_living_room')" class="bg-white rounded-2xl p-6 shadow-sm border border-transparent hover:border-brand-200 transition-colors cursor-pointer">
+          <div class="flex justify-between items-start mb-6">
+            <div class="w-10 h-10 bg-cyan-50 rounded-full flex items-center justify-center">
+              <span class="text-cyan-500 text-xl font-bold">❄️</span>
+            </div>
+            <span id="status_fan_living_room" class="bg-emerald-50 text-emerald-600 text-[10px] font-bold px-2.5 py-1 rounded-full tracking-wide transition-colors">ACTIVE</span>
+          </div>
+          <h3 class="font-bold text-slate-900 text-lg">Fan</h3>
+          <p class="text-slate-400 text-xs mb-4">Master Bedroom</p>
+          <div class="flex items-baseline gap-1 mt-auto">
+            <span id="val_fan_living_room" class="text-3xl font-extrabold text-slate-900">Med</span>
+          </div>
+        </div>
+
+        <!-- Energy Card -->
+        <div id="card_monitor_energy_main" class="bg-white rounded-2xl p-6 shadow-sm border border-transparent hover:border-brand-200 transition-colors">
+          <div class="flex justify-between items-start mb-6">
+            <div class="w-10 h-10 bg-emerald-50 rounded-full flex items-center justify-center">
+              <span class="text-emerald-500 text-xl font-bold">⚡</span>
+            </div>
+            <span id="status_monitor_energy_main" class="bg-emerald-50 text-emerald-600 text-[10px] font-bold px-2.5 py-1 rounded-full tracking-wide transition-colors">ACTIVE</span>
+          </div>
+          <h3 class="font-bold text-slate-900 text-lg">Energy Monitoring</h3>
+          <p class="text-slate-400 text-xs mb-4">Whole House</p>
+          <div class="flex items-baseline gap-1 mt-auto">
+            <span id="val_monitor_energy_main" class="text-3xl font-extrabold text-emerald-600">1.2</span>
+            <span class="text-slate-400 font-medium">kW</span>
+          </div>
+        </div>
+
+        <!-- Temp Card -->
+        <div id="card_sensor_temperature_kitchen" class="bg-white rounded-2xl p-6 shadow-sm border border-transparent hover:border-brand-200 transition-colors opacity-80 backdrop-blur">
+          <div class="flex justify-between items-start mb-6">
+            <div class="w-10 h-10 bg-rose-50 rounded-full flex items-center justify-center">
+              <span class="text-rose-500 text-xl font-bold">🌡️</span>
+            </div>
+            <span id="status_sensor_temperature_kitchen" class="bg-emerald-50 text-emerald-600 text-[10px] font-bold px-2.5 py-1 rounded-full tracking-wide transition-colors">ACTIVE</span>
+          </div>
+          <h3 class="font-bold text-slate-900 text-lg">Temperature</h3>
+          <p class="text-slate-400 text-xs mb-4">Kitchen Ambient</p>
+          <div class="flex items-baseline gap-1 mt-auto">
+            <span id="val_sensor_temperature_kitchen" class="text-3xl font-extrabold text-slate-900">72</span>
+            <span class="text-slate-400 font-medium">°F</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY IT'S STRONG -->
+  <section class="bg-gray-200 py-12 pb-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="bg-white rounded-[40px] shadow-sm relative overflow-hidden flex flex-col lg:flex-row items-center border border-gray-100">
+        
+        <!-- Large decorative semi-circle -->
+        <div class="hidden lg:block absolute -top-32 -right-32 w-[600px] h-[600px] bg-brand-50 rounded-full opacity-50 z-0"></div>
+
+        <div class="p-12 lg:p-20 lg:w-1/2 relative z-10">
+          <h2 class="text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight mb-6">
+            Why This Project Is<br/>Strong
+          </h2>
+          <p class="text-slate-500 mb-10 max-w-md">
+            Designed for enterprise-grade scalability and developer focus. HomeSync is more than just an integration - it's a showcase of clean code principles.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-50 flex items-center justify-center text-brand-600 text-xs">✓</div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm mb-1">Async Programming</h4>
+                <p class="text-slate-500 text-xs leading-relaxed">Fully non-blocking I/O using Pytho's asyncio.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-50 flex items-center justify-center text-brand-600 text-xs">✓</div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm mb-1">Industry Patterns</h4>
+                <p class="text-slate-500 text-xs leading-relaxed">Domain Driven Design (DDD) for service layers.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-50 flex items-center justify-center text-brand-600 text-xs">✓</div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm mb-1">Scalable Architecture</h4>
+                <p class="text-slate-500 text-xs leading-relaxed">Microservices-ready REST backend separation.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-50 flex items-center justify-center text-brand-600 text-xs">✓</div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm mb-1">Robust Error Handling</h4>
+                <p class="text-slate-500 text-xs leading-relaxed">Advanced retry logic and graceful state recovery.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-8 lg:p-12 lg:w-1/2 w-full relative z-10 flex justify-center">
+          <div class="bg-surface-50 rounded-[32px] p-8 w-full shadow-inner border border-gray-100 flex flex-col items-center text-center">
+            <div class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Ready for Production</h3>
+            <p class="text-slate-500 text-sm mb-8">
+              HomeSync follows the official Home Assistant developer guidelines for integration quality and performance metrics.
+            </p>
+            <img src="/images/developer_code.png" alt="Developer coding" class="rounded-xl w-full object-cover shadow-soft h-[200px]" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-surface-50 py-32 text-center border-t border-gray-200">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">
+        Ready to synchronize your<br/>home?
+      </h2>
+      <p class="text-slate-500 text-lg mb-10">
+        Join thousands of home automation enthusiasts building on the HomeSync platform.
+      </p>
+      <a href="https://github.com" class="inline-flex items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white font-semibold px-8 py-4 rounded-xl shadow-float transition-all hover:-translate-y-0.5">
+        Explore the Full Implementation 🚀
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-white py-12 border-t border-gray-100">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <div class="font-bold text-slate-900 text-lg mb-1">HomeSync</div>
+        <div class="text-xs text-slate-400">© 2026 HomeSync Integration. All rights reserved.</div>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 text-xs font-medium text-slate-400">
+        <a href="#" class="hover:text-slate-900">Privacy Policy</a>
+        <a href="#" class="hover:text-slate-900">Terms of Service</a>
+        <a href="#" class="hover:text-slate-900">API Documentation</a>
+        <a href="#" class="hover:text-slate-900">System Status</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const API_URL = "http://localhost:8000";
+    const API_KEY = "homesync-dev-key-2024";
+
+    async function fetchDevices() {
+        try {
+            const response = await fetch(`${API_URL}/devices`, {
+                headers: { 'X-API-Key': API_KEY }
+            });
+            const devices = await response.json();
+            
+            devices.forEach(device => {
+                const card = document.getElementById(`card_${device.id}`);
+                const statusPill = document.getElementById(`status_${device.id}`);
+                const valSpan = document.getElementById(`val_${device.id}`);
+                
+                if (!statusPill) return;
+
+                if (device.state.is_on) {
+                    statusPill.textContent = "ACTIVE";
+                    statusPill.className = "bg-emerald-50 text-emerald-600 text-[10px] font-bold px-2.5 py-1 rounded-full tracking-wide transition-colors";
+                } else {
+                    statusPill.textContent = "OFFLINE";
+                    statusPill.className = "bg-slate-100 text-slate-500 text-[10px] font-bold px-2.5 py-1 rounded-full tracking-wide transition-colors";
+                }
+
+                if (device.device_type === 'light') {
+                    if (device.state.is_on) {
+                        valSpan.textContent = Math.round((device.state.brightness / 255) * 100);
+                    } else {
+                        valSpan.textContent = "0";
+                    }
+                } else if (device.device_type === 'fan') {
+                    if (!device.state.is_on) {
+                        valSpan.textContent = "Off";
+                    } else {
+                        let speed = device.state.fan_speed || 0;
+                        if (speed < 33) valSpan.textContent = "Low";
+                        else if (speed < 66) valSpan.textContent = "Med";
+                        else valSpan.textContent = "High";
+                    }
+                } else if (device.device_type === 'energy_monitor') {
+                    valSpan.textContent = device.state.power_kw ? device.state.power_kw.toFixed(2) : "0.00";
+                } else if (device.device_type === 'temperature_sensor') {
+                    let fahrenheit = (device.state.temperature_celsius * 9/5) + 32;
+                    valSpan.textContent = Math.round(fahrenheit);
+                }
+            });
+        } catch (e) {
+            console.error("Failed to fetch devices. Is the backend running on port 8000?", e);
+        }
+    }
+
+    async function toggleDevice(id) {
+        try {
+            await fetch(`${API_URL}/devices/${id}/toggle`, {
+                method: 'POST',
+                headers: { 'X-API-Key': API_KEY }
+            });
+            fetchDevices();
+        } catch (e) {
+            console.error("Failed to toggle device", e);
+        }
+    }
+
+    // Initial load and periodic polling
+    fetchDevices();
+    setInterval(fetchDevices, 2000);
+  </script>
+</body>
+</html>

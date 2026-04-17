@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to HomeSync API",
+        "description": "Enter the details for your HomeSync backend instance.",
+        "data": {
+          "api_url": "API Base URL",
+          "api_key": "API Key",
+          "update_interval": "Update Interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to reach the HomeSync API. Check the URL and try again.",
+      "invalid_auth": "Invalid API key. Please verify and retry.",
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "HomeSync is already configured for this API endpoint."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "HomeSync Options",
+        "data": {
+          "update_interval": "Update Interval (seconds)"
+        }
+      }
+    }
+  }
+}
